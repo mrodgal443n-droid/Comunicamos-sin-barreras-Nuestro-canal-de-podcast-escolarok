@@ -1,0 +1,1383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202606091016085DL0N7</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260609101608519NOP</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Comunicamos sin barreras: Nuestro canal de podcast escolar</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Marián Rodríguez Galindo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este proyecto tiene como objetivo mejorar la estructuración del lenguaje oral y la articulación del fonema vibrante múltiple mediante actividades lúdicas apoyadas en recursos digitales interactivos, favoreciendo además el desarrollo de la competencia digital del alumnado.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780991289778</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7a-dxjenb4w7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Comunicamos sin barreras: Nuestro canal de podcast escolar</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Comunicamos sin barreras: Nuestro canal de podcast escolar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Comunicamos sin barreras: Nuestro canal de podcast escolar</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Comunicamos sin barreras: Nuestro canal de podcast escolar</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7a-dxjenb4w7</odePageId>
+      <odeBlockId>block-1780929039419-4mulagtgl</odeBlockId>
+      <blockName>Comunicamos sin barreras: Nuestro canal de podcast escolar</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7a-dxjenb4w7</odePageId>
+          <odeBlockId>block-1780929039419-4mulagtgl</odeBlockId>
+          <odeIdeviceId>idevice-1780929039416-x9uk0vqc1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Área</strong>: Audición y Lenguaje</li>
+<li><strong>Nivel</strong>: 2.º de Educación Primaria</li>
+<li><strong>Temporalización</strong>: 1 sesión (segundo trimestre)</li>
+<li><strong>Metodología</strong>: Aprendizaje Basado en Juegos (ABJ)</li>
+<li><strong>Herramientas</strong>: Genially, Pizarra Digital Interactiva (PDI), tablets, códigos QR, grabadora de audio y rúbrica digital de coevaluación.<br /><br /><strong></strong></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929039416-x9uk0vqc1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><strong>Área</strong>: Audición y Lenguaje</li>\n<li><strong>Nivel</strong>: 2.º de Educación Primaria</li>\n<li><strong>Temporalización</strong>: 1 sesión (segundo trimestre)</li>\n<li><strong>Metodología</strong>: Aprendizaje Basado en Juegos (ABJ)</li>\n<li><strong>Herramientas</strong>: Genially, Pizarra Digital Interactiva (PDI), tablets, códigos QR, grabadora de audio y rúbrica digital de coevaluación.<br /><br /><strong></strong></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7b-o1kz86u1o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Presentación del proyecto</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7b-o1kz86u1o</odePageId>
+      <odeBlockId>block-1780929209760-43dzn2kva</odeBlockId>
+      <blockName>Presentación del proyecto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7b-o1kz86u1o</odePageId>
+          <odeBlockId>block-1780929209760-43dzn2kva</odeBlockId>
+          <odeIdeviceId>idevice-1780929209759-7hbk7o487</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto tiene como objetivo mejorar la estructuración del lenguaje oral y la articulación del fonema vibrante múltiple mediante actividades lúdicas apoyadas en recursos digitales interactivos, favoreciendo además el desarrollo de la competencia digital del alumnado.</p>
+<p><strong>Objetivos específicos:</strong></p>
+<ul>
+<li>Estructurar frases complejas de forma oral.</li>
+<li>Mejorar la articulación del fonema vibrante múltiple (/rr/)</li>
+<li>Desarrollar habilidades básicas de competencia digital mediante el uso de códigos QR y herramientas de grabación.</li>
+<li>Fomentar la autonomía y la resolución de problemas ante pequeñas incidencias tecnológicas.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929209759-7hbk7o487","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto tiene como objetivo mejorar la estructuración del lenguaje oral y la articulación del fonema vibrante múltiple mediante actividades lúdicas apoyadas en recursos digitales interactivos, favoreciendo además el desarrollo de la competencia digital del alumnado.</p>\n<p><strong>Objetivos específicos:</strong></p>\n<ul>\n<li>Estructurar frases complejas de forma oral.</li>\n<li>Mejorar la articulación del fonema vibrante múltiple (/rr/)</li>\n<li>Desarrollar habilidades básicas de competencia digital mediante el uso de códigos QR y herramientas de grabación.</li>\n<li>Fomentar la autonomía y la resolución de problemas ante pequeñas incidencias tecnológicas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7b-4xda1b0tm</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7b-4xda1b0tm</odePageId>
+      <odeBlockId>block-1780929327548-p2cmwmclt</odeBlockId>
+      <blockName>Producto final</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7b-4xda1b0tm</odePageId>
+          <odeBlockId>block-1780929327548-p2cmwmclt</odeBlockId>
+          <odeIdeviceId>idevice-1780929327547-io10z2f8f</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>¿Qué realizará el alumnado?</strong><br />El alumnado diseñará su propio comunicador digital utilizando fotografías de su entorno, pictogramas y grabaciones de voz realizadas con la tablet. A través de diferentes retos de conciencia fonológica y articulación, organizará estos recursos en un tablero interactivo para construir frases cada vez más complejas y funcionales.</p>
+<p>Además, participará en actividades de comparación y autoevaluación de sus producciones orales, identificando aspectos de mejora en la articulación y resolviendo pequeñas incidencias técnicas relacionadas con el uso de los dispositivos digitales.</p>
+<p>Como producto final, cada alumno elaborará un comunicador digital personalizado que incluirá imágenes, audios y estructuras lingüísticas creadas por él mismo.</p>
+<p><strong>Agrupamientos</strong></p>
+<ul>
+<li>Individual</li>
+<li>Parejas</li>
+<li>Pequeño grupo (3-4 alumnos)</li>
+</ul>
+<p><strong>Producto final: </strong>Creación de un comunicador digital interactivo personalizado con imágenes, pictogramas y grabaciones de voz propias, destinado a mejorar la estructuración del lenguaje oral, la articulación y la autonomía comunicativa del alumnado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929327547-io10z2f8f","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>¿Qué realizará el alumnado?</strong><br />El alumnado diseñará su propio comunicador digital utilizando fotografías de su entorno, pictogramas y grabaciones de voz realizadas con la tablet. A través de diferentes retos de conciencia fonológica y articulación, organizará estos recursos en un tablero interactivo para construir frases cada vez más complejas y funcionales.</p>\n<p>Además, participará en actividades de comparación y autoevaluación de sus producciones orales, identificando aspectos de mejora en la articulación y resolviendo pequeñas incidencias técnicas relacionadas con el uso de los dispositivos digitales.</p>\n<p>Como producto final, cada alumno elaborará un comunicador digital personalizado que incluirá imágenes, audios y estructuras lingüísticas creadas por él mismo.</p>\n<p><strong>Agrupamientos</strong></p>\n<ul>\n<li>Individual</li>\n<li>Parejas</li>\n<li>Pequeño grupo (3-4 alumnos)</li>\n</ul>\n<p><strong>Producto final: </strong>Creación de un comunicador digital interactivo personalizado con imágenes, pictogramas y grabaciones de voz propias, destinado a mejorar la estructuración del lenguaje oral, la articulación y la autonomía comunicativa del alumnado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7b-ltismef6t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Seguridad digital y licencias</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad digital y licencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Seguridad digital y licencias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Seguridad digital y licencias</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7b-ltismef6t</odePageId>
+      <odeBlockId>block-1780929544111-o3nbxzxs6</odeBlockId>
+      <blockName>Seguridad digital y licencias</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7b-ltismef6t</odePageId>
+          <odeBlockId>block-1780929544111-o3nbxzxs6</odeBlockId>
+          <odeIdeviceId>idevice-1780929544110-kak67cgmz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929544110-kak67cgmz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-u50ggt7k5</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Herramientas digitales</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-u50ggt7k5</odePageId>
+      <odeBlockId>block-1780929599894-pxemtlgus</odeBlockId>
+      <blockName>Herramientas digitales</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-u50ggt7k5</odePageId>
+          <odeBlockId>block-1780929599894-pxemtlgus</odeBlockId>
+          <odeIdeviceId>idevice-1780929599893-1dsaplq11</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Herramientas</strong></p>
+<ul>
+<li>Genially</li>
+<li>Tablets</li>
+<li>Grabadora de audio</li>
+<li>Códigos QR</li>
+<li>Pictogramas de ARASAAC</li>
+<li>Pizarra Digital Interactiva (PDI)</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929599893-1dsaplq11","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Herramientas</strong></p>\n<ul>\n<li>Genially</li>\n<li>Tablets</li>\n<li>Grabadora de audio</li>\n<li>Códigos QR</li>\n<li>Pictogramas de ARASAAC</li>\n<li>Pizarra Digital Interactiva (PDI)</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-edxz20ueb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-edxz20ueb</odePageId>
+      <odeBlockId>block-1780929774544-i1m55p25x</odeBlockId>
+      <blockName>Curación de contenidos</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-edxz20ueb</odePageId>
+          <odeBlockId>block-1780929774544-i1m55p25x</odeBlockId>
+          <odeIdeviceId>idevice-1780929774544-obd3bkvxr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><a href="https://www.symbaloo.com/home/mix/13ePLeA5RN" title="">Symbaloo</a><br /></li>
+<li><a href="https://padlet.com/marianrg1506/mi-rincon-de-al-recursos-y-herramientas-para-la-gestion-diar-nugxsbgsdw5o7sls" title="">Padlet</a></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929774544-obd3bkvxr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li><a href=\"https://www.symbaloo.com/home/mix/13ePLeA5RN\" title=\"\">Symbaloo</a><br /></li>\n<li><a href=\"https://padlet.com/marianrg1506/mi-rincon-de-al-recursos-y-herramientas-para-la-gestion-diar-nugxsbgsdw5o7sls\" title=\"\">Padlet</a></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-wctu6i285</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guia didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guia didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guia didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-wctu6i285</odePageId>
+      <odeBlockId>block-1780929914145-jb9gp491f</odeBlockId>
+      <blockName>Guia didáctica</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-wctu6i285</odePageId>
+          <odeBlockId>block-1780929914145-jb9gp491f</odeBlockId>
+          <odeIdeviceId>idevice-1780929914145-vcgks40kq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto se compone de 4 fases que desarrollo a continuación</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929914145-vcgks40kq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto se compone de 4 fases que desarrollo a continuación</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-mu5tchawh</odePageId>
+  <odeParentPageId>page-mq6c8a7c-wctu6i285</odeParentPageId>
+  <pageName>Fase 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-mu5tchawh</odePageId>
+      <odeBlockId>block-1780929947917-jejjyzq6q</odeBlockId>
+      <blockName>Fase 1: Inicio e Investigación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-mu5tchawh</odePageId>
+          <odeBlockId>block-1780929947917-jejjyzq6q</odeBlockId>
+          <odeIdeviceId>idevice-1780929947916-an6m78hg1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Fase 1: Inicio e Investigación (Sesiones 1 y 2)</strong></p>
+<p>Tarea del alumnado: Selección crítica de temas. El alumnado, por parejas de aprendizaje, utiliza las tabletas del centro para explorar un banco de noticias infantiles digitales previamente seleccionado en Symbaloo. Deben elegir una noticia que les interese y debatir el porqué.</p>
+<p>Criterio de Evaluación asociado: Criterio 1.1. Leer textos de diversa complejidad, en soporte papel o digital, de forma autónoma, seleccionando la información relevante.</p>
+<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso selectivo y crítico. Se limita la búsqueda a un entorno seguro y acotado para evitar la sobreestimulación visual y el contenido inapropiado.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929947916-an6m78hg1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Fase 1: Inicio e Investigación (Sesiones 1 y 2)</strong></p>\n<p>Tarea del alumnado: Selección crítica de temas. El alumnado, por parejas de aprendizaje, utiliza las tabletas del centro para explorar un banco de noticias infantiles digitales previamente seleccionado en Symbaloo. Deben elegir una noticia que les interese y debatir el porqué.</p>\n<p>Criterio de Evaluación asociado: Criterio 1.1. Leer textos de diversa complejidad, en soporte papel o digital, de forma autónoma, seleccionando la información relevante.</p>\n<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso selectivo y crítico. Se limita la búsqueda a un entorno seguro y acotado para evitar la sobreestimulación visual y el contenido inapropiado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-maz2jl0z7</odePageId>
+  <odeParentPageId>page-mq6c8a7c-wctu6i285</odeParentPageId>
+  <pageName>Fase 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-maz2jl0z7</odePageId>
+      <odeBlockId>block-1780929974168-2rq4kp5gy</odeBlockId>
+      <blockName>Fase 2: Desarrollo y Estructuración</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-maz2jl0z7</odePageId>
+          <odeBlockId>block-1780929974168-2rq4kp5gy</odeBlockId>
+          <odeIdeviceId>idevice-1780929974167-xpqrnlpht</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Fase 2: Desarrollo y Estructuración (Sesiones 3 y 4)</strong></p>
+<p>Tarea del alumnado: Redacción y adaptación del guion. Los alumnos redactan de forma colaborativa el guion de su sección del podcast en un documento compartido de Google Docs. En el aula de AL, utilizamos apoyos visuales integrados (bancos de pictogramas de ARASAAC) para estructurar correctamente las frases (Sujeto + Verbo + Predicado).</p>
+<p>Criterio de Evaluación asociado: Criterio 3.2. Redactar textos escritos y multimodales con corrección gramatical y ortográfica básica, progresando en la estructura oracional.</p>
+<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso colaborativo y saludable. Se establecen pautas de ergonomía visual frente a las pantallas y se fomenta el respeto en la escritura compartida.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780929974167-xpqrnlpht","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Fase 2: Desarrollo y Estructuración (Sesiones 3 y 4)</strong></p>\n<p>Tarea del alumnado: Redacción y adaptación del guion. Los alumnos redactan de forma colaborativa el guion de su sección del podcast en un documento compartido de Google Docs. En el aula de AL, utilizamos apoyos visuales integrados (bancos de pictogramas de ARASAAC) para estructurar correctamente las frases (Sujeto + Verbo + Predicado).</p>\n<p>Criterio de Evaluación asociado: Criterio 3.2. Redactar textos escritos y multimodales con corrección gramatical y ortográfica básica, progresando en la estructura oracional.</p>\n<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso colaborativo y saludable. Se establecen pautas de ergonomía visual frente a las pantallas y se fomenta el respeto en la escritura compartida.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-tn5igulm7</odePageId>
+  <odeParentPageId>page-mq6c8a7c-wctu6i285</odeParentPageId>
+  <pageName>Fase 3</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-tn5igulm7</odePageId>
+      <odeBlockId>block-1780930001229-sfcuzh6df</odeBlockId>
+      <blockName>Fase 3: Aplicación y Expresión</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-tn5igulm7</odePageId>
+          <odeBlockId>block-1780930001229-sfcuzh6df</odeBlockId>
+          <odeIdeviceId>idevice-1780930001228-q5lfi1w6c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Fase 3: Aplicación y Expresión (Sesiones 5 y 6)</strong></p>
+<p>Tarea del alumnado: Grabación y modulación de la voz. Utilizando micrófonos USB y la herramienta digital de edición de audio (como Podcastle o Audacity), el alumnado graba su voz. Practican activamente la articulación, las praxias previas, la entonación y el control del volumen de forma autónoma.</p>
+<p>Criterio de Evaluación asociado: Criterio 2.1. Expresarse oralmente con claridad y fluidez, adaptando el discurso a la situación comunicativa y utilizando recursos verbales y no verbales.</p>
+<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso diversificado y de autoevaluación. Escuchar su propia voz grabada les ayuda a realizar un feedback de su propia articulación de forma consciente.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780930001228-q5lfi1w6c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Fase 3: Aplicación y Expresión (Sesiones 5 y 6)</strong></p>\n<p>Tarea del alumnado: Grabación y modulación de la voz. Utilizando micrófonos USB y la herramienta digital de edición de audio (como Podcastle o Audacity), el alumnado graba su voz. Practican activamente la articulación, las praxias previas, la entonación y el control del volumen de forma autónoma.</p>\n<p>Criterio de Evaluación asociado: Criterio 2.1. Expresarse oralmente con claridad y fluidez, adaptando el discurso a la situación comunicativa y utilizando recursos verbales y no verbales.</p>\n<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso diversificado y de autoevaluación. Escuchar su propia voz grabada les ayuda a realizar un feedback de su propia articulación de forma consciente.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-9kjstqomi</odePageId>
+  <odeParentPageId>page-mq6c8a7c-wctu6i285</odeParentPageId>
+  <pageName>Fase 4</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Fase 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-9kjstqomi</odePageId>
+      <odeBlockId>block-1780930019332-1zu245376</odeBlockId>
+      <blockName>Fase 4: Difusión y Cierre</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-9kjstqomi</odePageId>
+          <odeBlockId>block-1780930019332-1zu245376</odeBlockId>
+          <odeIdeviceId>idevice-1780930019332-k7dr8dmmo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Fase 4: Difusión y Cierre (Sesión 7)</strong></p>
+<p>Tarea del alumnado: Publicación y decálogo de red segura. Subimos los audios al canal de radio/podcast escolar (iVoox). Antes de publicar, la clase diseña un breve cartel digital sobre el uso de la voz de los demás con respeto, comprometiéndose a no difundir audios de sus compañeros sin consentimiento.</p>
+<p>Criterio de Evaluación asociado: Criterio 5.2. Utilizar las tecnologías digitales de manera eficiente y segura para buscar información, comunicarse y trabajar en equipo.</p>
+<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso seguro, sostenible y ético. Se trabaja la identidad digital, el respeto a la privacidad de los compañeros y las normas básicas de netiqueta en la red.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780930019332-k7dr8dmmo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Fase 4: Difusión y Cierre (Sesión 7)</strong></p>\n<p>Tarea del alumnado: Publicación y decálogo de red segura. Subimos los audios al canal de radio/podcast escolar (iVoox). Antes de publicar, la clase diseña un breve cartel digital sobre el uso de la voz de los demás con respeto, comprometiéndose a no difundir audios de sus compañeros sin consentimiento.</p>\n<p>Criterio de Evaluación asociado: Criterio 5.2. Utilizar las tecnologías digitales de manera eficiente y segura para buscar información, comunicarse y trabajar en equipo.</p>\n<p>Uso responsable de la tecnología (Indicador 6.4.B2.1): Uso seguro, sostenible y ético. Se trabaja la identidad digital, el respeto a la privacidad de los compañeros y las normas básicas de netiqueta en la red.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7c-3r9jggdir</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Instrumentos de evauación</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evauación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evauación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7c-3r9jggdir</odePageId>
+      <odeBlockId>block-1780930102934-uvxz321fr</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7c-3r9jggdir</odePageId>
+          <odeBlockId>block-1780930102934-uvxz321fr</odeBlockId>
+          <odeIdeviceId>idevice-1780930102933-ga0rf8493</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>He estructurado el diseño bajo un enfoque competencial y de triangulación de datos en formato digital (Indicador 4.1.B2.1), aportando un total de tres instrumentos complementarios:</p>
+<ul>
+<li>Rúbrica Analítica de Desempeño Práctico (Docente): Integrada en las herramientas digitales del centro para medir la articulación y estructuración del lenguaje según el Criterio de Evaluación 2.1.</li>
+<li>Diana de Coevaluación Interactiva (Entre iguales): Implementada en tabletas digitales para evaluar la colaboración y el respeto en el uso técnico compartiendo periféricos (Criterio 3.2 y 5.2).</li>
+<li>Formulario Digital de Autoevaluación Lingüística y Emocional (Alumnado): Con adaptaciones visuales (pictogramas y caritas) para la autorregulación y la ergonomía digital.</li>
+</ul>
+<p>Los datos obtenidos se analizan con un fin puramente formativo para rediseñar las pautas ergonómicas de la SdA en tiempo real y emitir feedback visual accesible a las familias.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780930102933-ga0rf8493","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>He estructurado el diseño bajo un enfoque competencial y de triangulación de datos en formato digital (Indicador 4.1.B2.1), aportando un total de tres instrumentos complementarios:</p>\n<ul>\n<li>Rúbrica Analítica de Desempeño Práctico (Docente): Integrada en las herramientas digitales del centro para medir la articulación y estructuración del lenguaje según el Criterio de Evaluación 2.1.</li>\n<li>Diana de Coevaluación Interactiva (Entre iguales): Implementada en tabletas digitales para evaluar la colaboración y el respeto en el uso técnico compartiendo periféricos (Criterio 3.2 y 5.2).</li>\n<li>Formulario Digital de Autoevaluación Lingüística y Emocional (Alumnado): Con adaptaciones visuales (pictogramas y caritas) para la autorregulación y la ergonomía digital.</li>\n</ul>\n<p>Los datos obtenidos se analizan con un fin puramente formativo para rediseñar las pautas ergonómicas de la SdA en tiempo real y emitir feedback visual accesible a las familias.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq6c8a7d-s4hdxse7q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos finales</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos finales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos finales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq6c8a7d-s4hdxse7q</odePageId>
+      <odeBlockId>block-1780930375952-92sedo9rg</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq6c8a7d-s4hdxse7q</odePageId>
+          <odeBlockId>block-1780930375952-92sedo9rg</odeBlockId>
+          <odeIdeviceId>idevice-1780930375951-dldmptcqp</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Comunicamos sin barreras: Nuestro canal de podcast escolar</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Este proyecto tiene como objetivo mejorar la estructuración del lenguaje oral y la articulación del fonema vibrante múltiple mediante actividades lúdicas apoyadas en recursos digitales interactivos, favoreciendo además el desarrollo de la competencia digital del alumnado.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Marián Rodríguez Galindo</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
